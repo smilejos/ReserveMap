@@ -46,6 +46,13 @@
       "name": "沖繩",
       "center": { "lat": 26.3344, "lng": 127.8056 },
       "zoom": 9
+    },
+    {
+      "id": "JP-KYUSHU",
+      "countryId": "JP",
+      "name": "九州",
+      "center": { "lat": 32.5, "lng": 130.8 },
+      "zoom": 7
     }
   ],
   "categories": [
