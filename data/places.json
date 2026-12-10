@@ -2328,6 +2328,23 @@
       "address": "244新北市林口區麗林里文化二路一段32號",
       "note": "",
       "rating": null
+    },
+    {
+      "uid": "664f1665-aa04-434b-ad91-f50b3d5b3f64",
+      "id": "TW-F-00020",
+      "name": "拿靠早午餐 ｜林口遠雄仁愛店｜團體訂購｜外帶美食",
+      "countryId": "TW",
+      "regionId": "TW-LINKOU",
+      "categoryId": "F",
+      "subcategoryId": "FOOD_STALL",
+      "coordinates": {
+        "lat": 25.0784324,
+        "lng": 121.3732235
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E6%8B%BF%E9%9D%A0%E6%97%A9%E5%8D%88%E9%A4%90+%EF%BD%9C%E6%9E%97%E5%8F%A3%E9%81%A0%E9%9B%84%E4%BB%81%E6%84%9B%E5%BA%97%EF%BD%9C%E5%9C%98%E9%AB%94%E8%A8%82%E8%B3%BC%EF%BD%9C%E5%A4%96%E5%B8%B6%E7%BE%8E%E9%A3%9F&ftid=0x3442a72c61198667%3A0x5b494addd1f350d9",
+      "address": "244新北市林口區湖南里文化三路二段8之1號",
+      "note": "",
+      "rating": null
     }
   ]
 }
