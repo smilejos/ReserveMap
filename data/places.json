@@ -2311,6 +2311,23 @@
       "address": "244新北市林口區文化二路一段30號",
       "note": "",
       "rating": null
+    },
+    {
+      "uid": "2517bafc-4df6-43b2-9cd3-1ae572da67b2",
+      "id": "TW-F-00019",
+      "name": "青山-青茶專業製作 林口文化店",
+      "countryId": "TW",
+      "regionId": "TW-LINKOU",
+      "categoryId": "F",
+      "subcategoryId": "DRINK",
+      "coordinates": {
+        "lat": 25.0675233,
+        "lng": 121.3649727
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E9%9D%92%E5%B1%B1-%E9%9D%92%E8%8C%B6%E5%B0%88%E6%A5%AD%E8%A3%BD%E4%BD%9C+%E6%9E%97%E5%8F%A3%E6%96%87%E5%8C%96%E5%BA%97&ftid=0x3442a7cb665db067%3A0x56b71633d069d0e8",
+      "address": "244新北市林口區麗林里文化二路一段32號",
+      "note": "",
+      "rating": null
     }
   ]
 }
