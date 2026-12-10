@@ -2515,6 +2515,159 @@
       "address": "6 Chome-23-1 Naka, Hakata Ward, Fukuoka, 812-8627日本",
       "note": "",
       "rating": null
+    },
+    {
+      "uid": "4be8ac98-cfd0-40a7-8210-6b27340f7c07",
+      "id": "JP-L-00040",
+      "name": "海之中道海濱公園",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "PARK",
+      "coordinates": {
+        "lat": 33.6535446,
+        "lng": 130.35641
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E6%B5%B7%E4%B9%8B%E4%B8%AD%E9%81%93%E6%B5%B7%E6%BF%B1%E5%85%AC%E5%9C%92&ftid=0x35418db21f7a0a69%3A0xbddf8f834abb318f",
+      "address": "18-25 Saitozaki, Higashi Ward, Fukuoka, 811-0321日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "deef7b63-6869-43d0-94a7-c60cfde2756f",
+      "id": "JP-L-00041",
+      "name": "海洋世界海之中道",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "EXHIBITION",
+      "coordinates": {
+        "lat": 33.660851,
+        "lng": 130.363413
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E6%B5%B7%E6%B4%8B%E4%B8%96%E7%95%8C%E6%B5%B7%E4%B9%8B%E4%B8%AD%E9%81%93&ftid=0x35418db11a488b47%3A0xbf3a0dd967c4c244",
+      "address": "18-28 Saitozaki, Higashi Ward, Fukuoka, 811-0321日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "63881fb7-0402-4aef-afc5-ce73a1ae6c7a",
+      "id": "JP-L-00042",
+      "name": "九州自然動物園",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "ENTERTAINMENT",
+      "coordinates": {
+        "lat": 33.3509251,
+        "lng": 131.4137658
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E4%B9%9D%E5%B7%9E%E8%87%AA%E7%84%B6%E5%8B%95%E7%89%A9%E5%9C%92&ftid=0x3546a82560d12c2f%3A0x6f9e5e00fb890acd",
+      "address": "日本〒872-0722 Oita, Usa, Ajimumachi Minamihata, ２−1755-1",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "1b69ddb0-317f-4eca-a45b-2b597f051a3c",
+      "id": "JP-L-00043",
+      "name": "阿蘇卡德利動物樂園",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "ENTERTAINMENT",
+      "coordinates": {
+        "lat": 32.9326097,
+        "lng": 131.0669273
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E9%98%BF%E8%98%87%E5%8D%A1%E5%BE%B7%E5%88%A9%E5%8B%95%E7%89%A9%E6%A8%82%E5%9C%92&ftid=0x3541271a7f16d5ff%3A0xb831cf5de9d4e530",
+      "address": "2163 Kurokawa, Aso, Kumamoto 869-2225日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "a060f83f-1cc4-446d-9bd2-627a80632328",
+      "id": "JP-L-00044",
+      "name": "福岡市動植物園",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "ENTERTAINMENT",
+      "coordinates": {
+        "lat": 33.5728036,
+        "lng": 130.3910108
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92&ftid=0x35419162ab6b8343%3A0x5b6577993f51259c",
+      "address": "1-1 Minamikoen, Chuo Ward, Fukuoka, 810-0037日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "bcd05da9-9358-42f6-8f17-ebf4a04fce6b",
+      "id": "JP-L-00045",
+      "name": "Harmonyland",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "ENTERTAINMENT",
+      "coordinates": {
+        "lat": 33.4001589,
+        "lng": 131.5468003
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=Harmonyland&ftid=0x354419160bd9403d%3A0x15959a47553a547d",
+      "address": "日本〒879-1502 Oita, Hayami District, Hiji, Fujiwara, 5933 ハーモニーランド",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "03a86e75-b682-42ac-81fe-3b76b8f3ce1e",
+      "id": "JP-L-00046",
+      "name": "teamLab森林 福岡",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "EXHIBITION",
+      "coordinates": {
+        "lat": 33.5949959,
+        "lng": 130.3636745
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=teamLab%E6%A3%AE%E6%9E%97+%E7%A6%8F%E5%B2%A1&ftid=0x354193b4f4880cbd%3A0xd230f30c0da002c",
+      "address": "日本〒810-0065 Fukuoka, Chuo Ward, Jigyohama, 2 Chome−2−6 5F BOSS E・ZO FUKUOKA",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "305ba677-d6e7-47e0-92d1-5619d714aac2",
+      "id": "JP-L-00047",
+      "name": "福岡麵包超人兒童博物館 in 購物商場",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "ENTERTAINMENT",
+      "coordinates": {
+        "lat": 33.5951049,
+        "lng": 130.4058425
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E7%A6%8F%E5%B2%A1%E9%BA%B5%E5%8C%85%E8%B6%85%E4%BA%BA%E5%85%92%E7%AB%A5%E5%8D%9A%E7%89%A9%E9%A4%A8+in+%E8%B3%BC%E7%89%A9%E5%95%86%E5%A0%B4&ftid=0x354191eb55e903f3%3A0xaf5e1e06036d057",
+      "address": "日本〒812-0027 Fukuoka, Hakata Ward, 博多区下川端町3−1 5F-6F",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "94d2ba27-78e8-4320-a3fc-c843b1ffa017",
+      "id": "JP-L-00048",
+      "name": "KidZania Fukuoka",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "ENTERTAINMENT",
+      "coordinates": {
+        "lat": 33.5654476,
+        "lng": 130.4392585
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=KidZania+Fukuoka&ftid=0x3541919a03dca9f5%3A0x89114c74826cdaf9",
+      "address": "日本〒812-8627 Fukuoka, Hakata Ward, Naka, 6 Chome−23−1 ららぽーと福岡",
+      "note": "",
+      "rating": null
     }
   ]
 }
