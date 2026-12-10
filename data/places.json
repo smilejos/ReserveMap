@@ -2345,6 +2345,176 @@
       "address": "244新北市林口區湖南里文化三路二段8之1號",
       "note": "",
       "rating": null
+    },
+    {
+      "uid": "4fbf455b-40a7-4cde-ab6e-2ad9914379c5",
+      "id": "JP-L-00034",
+      "name": "太宰府天滿宮",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "ATTRACTION",
+      "coordinates": {
+        "lat": 33.5213697,
+        "lng": 130.5348239
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A4%A9%E6%BB%BF%E5%AE%AE&ftid=0x35419b9f2aebfbcd%3A0xb824d1aba75fae97",
+      "address": "4 Chome-7-1 Saifu, Dazaifu, Fukuoka 818-0117日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "231543e6-eec0-47a0-8667-356979b93156",
+      "id": "JP-L-00035",
+      "name": "熊本城",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "ATTRACTION",
+      "coordinates": {
+        "lat": 32.8061859,
+        "lng": 130.7058335
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E7%86%8A%E6%9C%AC%E5%9F%8E&ftid=0x3540f40e023aca59%3A0x5e8b66c876cde430",
+      "address": "1-1 Honmaru, Chuo Ward, Kumamoto, 860-0002日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "cba5327d-78df-48a1-92b1-8f15f264a893",
+      "id": "JP-L-00036",
+      "name": "阿蘇山",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "ATTRACTION",
+      "coordinates": {
+        "lat": 32.8985064,
+        "lng": 131.0874754
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E9%98%BF%E8%98%87%E5%B1%B1&ftid=0x3540d87b844258f9%3A0x374a44e66d271103",
+      "address": "Takawara, 阿蘇市熊本縣 869-2223日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "25bdf547-756c-4dcf-91fc-41fda0f87a19",
+      "id": "JP-L-00037",
+      "name": "別府地獄之旅",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "ATTRACTION",
+      "coordinates": {
+        "lat": 33.3158833,
+        "lng": 131.4696745
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E5%88%A5%E5%BA%9C%E5%9C%B0%E7%8D%84%E4%B9%8B%E6%97%85&ftid=0x3546a7b960bca539%3A0x8bdccd2d35d910f2",
+      "address": "559-1 Kannawa, Beppu, Oita 874-0000日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "4e84f5df-6bb5-4ca6-9e52-168a9e0fc700",
+      "id": "JP-L-00038",
+      "name": "豪斯登堡",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "ENTERTAINMENT",
+      "coordinates": {
+        "lat": 33.0897198,
+        "lng": 129.7918921
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E8%B1%AA%E6%96%AF%E7%99%BB%E5%A0%A1&ftid=0x356abd666eb3cfbd%3A0x6f267b427d8778f7",
+      "address": "1-1 Huis Ten Bosch Machi, Sasebo, Nagasaki 859-3243日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "30627b35-9a1a-4572-af70-3c1beecd6e43",
+      "id": "JP-L-00039",
+      "name": "櫻島",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "L",
+      "subcategoryId": "ATTRACTION",
+      "coordinates": {
+        "lat": 31.583333,
+        "lng": 130.65
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E6%AB%BB%E5%B3%B6&ftid=0x353ef572006aed97%3A0x9765ad14cf618e94",
+      "address": "日本〒891-1420 鹿兒島縣鹿兒島市櫻島赤水町",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "e36ef056-0ae4-4392-a2bd-66acf7f0c1a9",
+      "id": "JP-S-00006",
+      "name": "博多運河城",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "S",
+      "subcategoryId": "MALL",
+      "coordinates": {
+        "lat": 33.5896305,
+        "lng": 130.4109478
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E5%8D%9A%E5%A4%9A%E9%81%8B%E6%B2%B3%E5%9F%8E&ftid=0x354191958981c361%3A0xe0edba177a7419d1",
+      "address": "1 Chome-2-2 Sumiyoshi, Hakata Ward, Fukuoka, 812-0018日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "001c06d5-2541-4bd5-af0c-a36985ec736e",
+      "id": "JP-S-00007",
+      "name": "AMU PLAZA博多",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "S",
+      "subcategoryId": "MALL",
+      "coordinates": {
+        "lat": 33.58981,
+        "lng": 130.4204315
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=AMU+PLAZA%E5%8D%9A%E5%A4%9A&ftid=0x354191c7ea885905%3A0x56198a5b265cebf4",
+      "address": "1-1 Hakataekichuogai, Hakata Ward, Fukuoka, 812-0012日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "67e2844e-228d-46f6-964e-c7d6a27a4e46",
+      "id": "JP-S-00008",
+      "name": "天神地下街",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "S",
+      "subcategoryId": "MALL",
+      "coordinates": {
+        "lat": 33.5913757,
+        "lng": 130.3988893
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E5%A4%A9%E7%A5%9E%E5%9C%B0%E4%B8%8B%E8%A1%97&ftid=0x3541918ea317bdf7%3A0xa69f5c429994a19b",
+      "address": "日本〒810-0001 Fukuoka, Chuo Ward, Tenjin, 2-chōme−1, 地下1・2・3号",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "fd87e506-108b-496d-adfd-8051ea218fc5",
+      "id": "JP-S-00009",
+      "name": "LaLaport 福岡",
+      "countryId": "JP",
+      "regionId": "JP-KYUSHU",
+      "categoryId": "S",
+      "subcategoryId": "MALL",
+      "coordinates": {
+        "lat": 33.5645229,
+        "lng": 130.4383199
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=LaLaport+%E7%A6%8F%E5%B2%A1&ftid=0x354191e79a67d911%3A0xe57737261ee4d100",
+      "address": "6 Chome-23-1 Naka, Hakata Ward, Fukuoka, 812-8627日本",
+      "note": "",
+      "rating": null
     }
   ]
 }
