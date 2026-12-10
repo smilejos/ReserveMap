@@ -2294,6 +2294,23 @@
     "address": "26548, Taiwan, Yilan County, Luodong Township, Xinyi Village, Zhongzheng N Rd, 118號",
     "note": "",
     "rating": null
-  }
+  },
+    {
+      "uid": "ed31e949-8f32-4fdc-9723-52db1f34a1bc",
+      "id": "TW-F-00018",
+      "name": "小島飯糰",
+      "countryId": "TW",
+      "regionId": "TW-LINKOU",
+      "categoryId": "F",
+      "subcategoryId": "FOOD_STALL",
+      "coordinates": {
+        "lat": 25.0674913,
+        "lng": 121.3649439
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E5%B0%8F%E5%B3%B6%E9%A3%AF%E7%B3%B0&ftid=0x3442a727833fe355%3A0xe49f905566a25767",
+      "address": "244新北市林口區文化二路一段30號",
+      "note": "",
+      "rating": null
+    }
   ]
 }
