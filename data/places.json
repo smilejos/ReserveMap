@@ -2668,6 +2668,244 @@
       "address": "日本〒812-8627 Fukuoka, Hakata Ward, Naka, 6 Chome−23−1 ららぽーと福岡",
       "note": "",
       "rating": null
+    },
+    {
+      "uid": "bb3d9b5d-a3b7-4da2-b033-902dcbed8684",
+      "id": "JP-L-00049",
+      "name": "Universal Studios Japan",
+      "countryId": "JP",
+      "regionId": "JP-KANSAI",
+      "categoryId": "L",
+      "subcategoryId": "ENTERTAINMENT",
+      "coordinates": {
+        "lat": 34.665442,
+        "lng": 135.4323382
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=Universal+Studios+Japan&ftid=0x6000e0d083d5e25d%3A0x3605fe25303252aa",
+      "address": "2 Chome-1-33 Sakurajima, Konohana Ward, Osaka, 554-0031日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "a97ac2a3-aa04-439a-a6d1-7e44096dc01a",
+      "id": "JP-L-00050",
+      "name": "海遊館",
+      "countryId": "JP",
+      "regionId": "JP-KANSAI",
+      "categoryId": "L",
+      "subcategoryId": "EXHIBITION",
+      "coordinates": {
+        "lat": 34.6545182,
+        "lng": 135.4289645
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E6%B5%B7%E9%81%8A%E9%A4%A8&ftid=0x6000e8f48c0da9cd%3A0x6f83c520ae082ccc",
+      "address": "1 Chome-1-10 Kaigandori, Minato Ward, Osaka, 552-0022日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "8e52d4dd-29da-4748-8ba5-3759a4d82291",
+      "id": "JP-L-00051",
+      "name": "キッズプラザ大阪",
+      "countryId": "JP",
+      "regionId": "JP-KANSAI",
+      "categoryId": "L",
+      "subcategoryId": "EXHIBITION",
+      "coordinates": {
+        "lat": 34.7045728,
+        "lng": 135.5104418
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E3%82%AD%E3%83%83%E3%82%BA%E3%83%97%E3%83%A9%E3%82%B6%E5%A4%A7%E9%98%AA&ftid=0x6000e6c0c6a69611%3A0xb59c1a545c152775",
+      "address": "Kan-Tele Ogimachi Square, 1F,3F,4F,5F, 2 Chome-1-7 Ogimachi, Kita Ward, Osaka, 530-0025日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "df5d7223-2946-4929-8e53-aaf21422ee44",
+      "id": "JP-L-00052",
+      "name": "NIFREL",
+      "countryId": "JP",
+      "regionId": "JP-KANSAI",
+      "categoryId": "L",
+      "subcategoryId": "EXHIBITION",
+      "coordinates": {
+        "lat": 34.806416,
+        "lng": 135.53362
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=NIFREL&ftid=0x6000fcad50479643%3A0xd55fc65092ad11c7",
+      "address": "日本〒565-0826 大阪府吹田市千里万博公園2-1 EXPOCITY内",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "9f3d1882-8153-4232-8151-b3de67747dec",
+      "id": "JP-L-00053",
+      "name": "カップヌードルミュージアム 大阪池田",
+      "countryId": "JP",
+      "regionId": "JP-KANSAI",
+      "categoryId": "L",
+      "subcategoryId": "EXHIBITION",
+      "coordinates": {
+        "lat": 34.8181084,
+        "lng": 135.4267016
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E3%82%AB%E3%83%83%E3%83%97%E3%83%8C%E3%83%BC%E3%83%89%E3%83%AB%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0+%E5%A4%A7%E9%98%AA%E6%B1%A0%E7%94%B0&ftid=0x6000f0c60f096aa7%3A0xe581ef01f49dbaa",
+      "address": "8-25 Masumicho, Ikeda, Osaka 563-0041日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "087489e9-c965-4444-b81c-d7725a661dbc",
+      "id": "JP-L-00054",
+      "name": "大阪城",
+      "countryId": "JP",
+      "regionId": "JP-KANSAI",
+      "categoryId": "L",
+      "subcategoryId": "ATTRACTION",
+      "coordinates": {
+        "lat": 34.6873153,
+        "lng": 135.5262013
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E5%A4%A7%E9%98%AA%E5%9F%8E&ftid=0x6000e0cd5c283afd%3A0xf01d07d5ca11e41",
+      "address": "1-1 Osakajo, Chuo Ward, Osaka, 540-0002日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "19b2bfad-ec98-423e-8879-fce3271eb630",
+      "id": "JP-L-00055",
+      "name": "京都鐵道博物館",
+      "countryId": "JP",
+      "regionId": "JP-KANSAI",
+      "categoryId": "L",
+      "subcategoryId": "EXHIBITION",
+      "coordinates": {
+        "lat": 34.9870986,
+        "lng": 135.7422732
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E4%BA%AC%E9%83%BD%E9%90%B5%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8&ftid=0x6001061746adc243%3A0x899ffa889ace79ed",
+      "address": "Kankijicho, Shimogyo Ward, Kyoto, 600-8835日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "b3c0b6c1-7b96-4cc3-8fd7-96af8a323447",
+      "id": "JP-L-00056",
+      "name": "東映太秦映畫村",
+      "countryId": "JP",
+      "regionId": "JP-KANSAI",
+      "categoryId": "L",
+      "subcategoryId": "ENTERTAINMENT",
+      "coordinates": {
+        "lat": 35.0168027,
+        "lng": 135.7086237
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E6%9D%B1%E6%98%A0%E5%A4%AA%E7%A7%A6%E6%98%A0%E7%95%AB%E6%9D%91&ftid=0x6001077138dffbb9%3A0x2bba0881d61d9667",
+      "address": "10 Uzumasa Higashihachiokachō, Ukyo Ward, Kyoto, 616-8586日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "4e15412f-f2aa-468d-8928-76444ab16e10",
+      "id": "JP-L-00057",
+      "name": "嵐山",
+      "countryId": "JP",
+      "regionId": "JP-KANSAI",
+      "categoryId": "L",
+      "subcategoryId": "ATTRACTION",
+      "coordinates": {
+        "lat": 35.009449,
+        "lng": 135.666773
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E5%B5%90%E5%B1%B1&ftid=0x6001075451efd3e3%3A0xabaad64f597b014c",
+      "address": null,
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "13604cc1-55a8-46bf-9a19-62df28a5d6f5",
+      "id": "JP-L-00058",
+      "name": "伏見稻荷大社",
+      "countryId": "JP",
+      "regionId": "JP-KANSAI",
+      "categoryId": "L",
+      "subcategoryId": "ATTRACTION",
+      "coordinates": {
+        "lat": 34.9671402,
+        "lng": 135.7726717
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E4%BC%8F%E8%A6%8B%E7%A8%BB%E8%8D%B7%E5%A4%A7%E7%A4%BE&ftid=0x60010f153d2e6d21%3A0x7b1aca1c753ae2e9",
+      "address": "68 Fukakusa Yabunouchicho, Fushimi Ward, Kyoto, 612-0882日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "d7e32b62-ef75-41ff-9f3b-d00d3acf8079",
+      "id": "JP-L-00059",
+      "name": "金閣寺",
+      "countryId": "JP",
+      "regionId": "JP-KANSAI",
+      "categoryId": "L",
+      "subcategoryId": "ATTRACTION",
+      "coordinates": {
+        "lat": 35.03937,
+        "lng": 135.7292431
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E9%87%91%E9%96%A3%E5%AF%BA&ftid=0x6001a820c0eb46bd%3A0xee4272b1c22645f",
+      "address": "1 Kinkakujicho, Kita Ward, Kyoto, 603-8361日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "e5539ab2-05c8-44b6-ae8d-bd351857ad30",
+      "id": "JP-L-00060",
+      "name": "元離宮二條城",
+      "countryId": "JP",
+      "regionId": "JP-KANSAI",
+      "categoryId": "L",
+      "subcategoryId": "ATTRACTION",
+      "coordinates": {
+        "lat": 35.0142299,
+        "lng": 135.748218
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E5%85%83%E9%9B%A2%E5%AE%AE%E4%BA%8C%E6%A2%9D%E5%9F%8E&ftid=0x600107d40a2b9b0b%3A0x106b8759906a2f2f",
+      "address": "541 Nijojocho, Nakagyo Ward, Kyoto, 604-8301日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "28274bed-f4a6-4cd3-87f6-e031d810dc81",
+      "id": "JP-L-00061",
+      "name": "京都国際マンガミュージアム",
+      "countryId": "JP",
+      "regionId": "JP-KANSAI",
+      "categoryId": "L",
+      "subcategoryId": "EXHIBITION",
+      "coordinates": {
+        "lat": 35.011859,
+        "lng": 135.7594816
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E4%BA%AC%E9%83%BD%E5%9B%BD%E9%9A%9B%E3%83%9E%E3%83%B3%E3%82%AC%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0&ftid=0x600108867f895a87%3A0xf21ed27a3085034c",
+      "address": "452 Kinbukicho, Nakagyo Ward, Kyoto, 604-0846日本",
+      "note": "",
+      "rating": null
+    },
+    {
+      "uid": "fb81d99f-2be9-453b-a497-7b78180c8ec3",
+      "id": "JP-L-00062",
+      "name": "東大寺",
+      "countryId": "JP",
+      "regionId": "JP-KANSAI",
+      "categoryId": "L",
+      "subcategoryId": "ATTRACTION",
+      "coordinates": {
+        "lat": 34.6889851,
+        "lng": 135.8398158
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E6%9D%B1%E5%A4%A7%E5%AF%BA&ftid=0x600139907a0876dd%3A0xf890ac3f9dd53c8f",
+      "address": "406-1 Zoshicho, Nara, 630-8587日本",
+      "note": "",
+      "rating": null
     }
   ]
 }
