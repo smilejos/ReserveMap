@@ -53,6 +53,13 @@
       "name": "九州",
       "center": { "lat": 32.5, "lng": 130.8 },
       "zoom": 7
+    },
+    {
+      "id": "JP-KANSAI",
+      "countryId": "JP",
+      "name": "關西",
+      "center": { "lat": 34.8, "lng": 135.6 },
+      "zoom": 8
     }
   ],
   "categories": [
