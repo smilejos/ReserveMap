@@ -3093,6 +3093,23 @@
       "address": "日本〒616-8386 Kyoto, Ukyo Ward, Sagakamenoocho, ６",
       "note": "",
       "rating": null
+    },
+    {
+      "uid": "74bed31f-eeab-42a6-8529-1925dbe608fa",
+      "id": "TW-F-00021",
+      "name": "日日。好好 agoodday cafe'",
+      "countryId": "TW",
+      "regionId": "TW-LINKOU",
+      "categoryId": "F",
+      "subcategoryId": "CAFE",
+      "coordinates": {
+        "lat": 25.073957,
+        "lng": 121.3644795
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=%E6%97%A5%E6%97%A5%E3%80%82%E5%A5%BD%E5%A5%BD+agoodday+cafe%27&ftid=0x3442a7a5e5578e9f%3A0x51677a6919d48397",
+      "address": "244新北市林口區民族路20號",
+      "note": "",
+      "rating": null
     }
   ]
 }
