@@ -3110,6 +3110,23 @@
       "address": "244新北市林口區民族路20號",
       "note": "",
       "rating": null
+    },
+    {
+      "uid": "dcee1491-39db-4c81-8b7c-43ec4aa9360e",
+      "id": "TW-F-00022",
+      "name": "Grato Coffee ｜咖啡廳 ｜輕食｜蛋糕｜無訂位服務｜",
+      "countryId": "TW",
+      "regionId": "TW-LINKOU",
+      "categoryId": "F",
+      "subcategoryId": "CAFE",
+      "coordinates": {
+        "lat": 25.0737614,
+        "lng": 121.3643714
+      },
+      "googleMapsUrl": "https://www.google.com/maps?q=Grato+Coffee+%EF%BD%9C%E5%92%96%E5%95%A1%E5%BB%B3+%EF%BD%9C%E8%BC%95%E9%A3%9F%EF%BD%9C%E8%9B%8B%E7%B3%95%EF%BD%9C%E7%84%A1%E8%A8%82%E4%BD%8D%E6%9C%8D%E5%8B%99%EF%BD%9C&ftid=0x3442a7728e55d28d%3A0x781c413585e80c4e",
+      "address": "244新北市林口區南勢里南勢街33號",
+      "note": "",
+      "rating": null
     }
   ]
 }
